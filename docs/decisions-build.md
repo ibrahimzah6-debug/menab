@@ -370,3 +370,10 @@ Supabase warned that the free plan's download quota (5 GB a month) was passed. S
 - Smarter waiting: while AI work runs, the page asks /p/[id]/status every 5 seconds whether anything changed (when documents, pictures and media last changed), and reloads only when it did. Before, it reloaded the whole page every 4 seconds.
 - The private links the AI models fetch (Kie.ai) are unchanged. The profile photo keeps its own link: it is one small file outside the workspace folders.
 - Later: small preview copies of pictures for grids (speed pass), and the Supabase Pro plan before the ZAH team uses Menab daily.
+
+## B47. When the database does not answer (Ibrahim, 29 Dec 2026)
+
+On 29 Dec the Supabase project was paused ("Inactive"), so every page waited for the sign-in check and Vercel showed "504 MIDDLEWARE_INVOCATION_TIMEOUT". It was restored the same day; nothing was lost.
+- The sign-in check now waits at most 6 seconds. If the database does not answer, pages show a short "Menab is not reachable right now. Your work is safe. Try again in a minute." in English and Arabic, and the AI and media addresses answer with the same message, instead of hanging until Vercel gives up.
+- The public website and the login page still open.
+- To avoid pauses: the free plan pauses after a week without use, and Supabase can restrict a project that passes the free quotas. Supabase Pro is needed before the ZAH team uses Menab daily.
